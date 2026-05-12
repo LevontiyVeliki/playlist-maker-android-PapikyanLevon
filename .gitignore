@@ -1,0 +1,18 @@
+# Built artifacts
+build/
+app/build/
+# Gradle
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+local.properties
+# IDE
+.idea/
+*.iml
+.DS_Store
+# Android Studio
+captures/
+.externalNativeBuild/
+.cxx/
+# Keystore
+*.jks
+*.keystore
